@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Generated route/type artifacts checked into the repo.
+    "types/**",
   ]),
 ]);
 
